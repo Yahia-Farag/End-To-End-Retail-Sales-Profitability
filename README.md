@@ -1,4 +1,4 @@
-# End-to-End Retail Sales & Profitability Analytics (Power BI)
+# End-to-End Retail Sales & Profitability Analytics
 
 An end-to-end Business Intelligence and Data Analytics solution transforming raw, unstructured retail sales tables into a clean **Star Schema** data model and an interactive **2-page Power BI executive dashboard**.
 
