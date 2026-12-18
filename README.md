@@ -2,7 +2,7 @@
 
 An end-to-end Business Intelligence and Data Analytics solution transforming raw, unstructured retail sales tables into a clean **Star Schema** data model and an interactive **2-page Power BI executive dashboard**.
 
-🔗 **[View Live Interactive Dashboard on Power BI Service](https://app.powerbi.com/view?r=eyJrIjoiYTgwNzFjYzQtYzU3MS00Zjc4LTliOGYtZjg1NjY1MzdkMGVkIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)**
+🔗 **[View Live Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYTgwNzFjYzQtYzU3MS00Zjc4LTliOGYtZjg1NjY1MzdkMGVkIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)**
 
 ---
 
@@ -11,12 +11,12 @@ An end-to-end Business Intelligence and Data Analytics solution transforming raw
 ### Page 1: Retail Sales & Profitability Overview
 Tracks executive KPIs (`81.23M` Total Revenue, `39.35M` Total Cost, `41.88M` Total Profit, `51.56%` Profit Margin, `1.26M` Total Qty Sold), multi-year & monthly seasonality trends, category profitability, top-performing products, and regional performance across cities.
 
-![Overview Dashboard](Dashboard_1.png)
+![Overview Dashboard](Dashboard/Dashboard_1.png)
 
 ### Page 2: Product Risk & Team Performance
 Diagnoses unit economics (`$1.98K` Avg Order Value, `30.86` Avg Qty/Order, `1.74M` Avg Profit/Customer), flags low-margin SKUs (`38` out of `100` products) via a **Product Profitability Matrix (Scatter Chart)**, highlights top profit-generating customers, evaluates sales representative performance, and compares revenue across gender and product categories.
 
-![Product Risk & Team Performance Dashboard](Dashboard_2.png)
+![Product Risk & Team Performance Dashboard](Dashboard/Dashboard_2.png)
 
 ---
 
@@ -34,24 +34,24 @@ Raw transactional and lookup tables contained formatting inconsistencies, extra 
 ### 1. Sales Fact Table (`Fact_Sales`)
 | Before Cleaning | After Cleaning |
 | :---: | :---: |
-| ![Sales Before](sales-before.png) | ![Sales After](sales-after.png) |
+| ![Sales Before](Data%20Cleaning/sales-before.png) | ![Sales After](Data%20Cleaning/sales-after.png) |
 
 ### 2. Products Dimension (`Dim_Products`)
 | Before Cleaning | After Cleaning |
 | :---: | :---: |
-| ![Products Before](products-before.png) | ![Products After](products-after.png) |
+| ![Products Before](Data%20Cleaning/products-before.png) | ![Products After](Data%20Cleaning/products-after.png) |
 
 ### 3. Customers Dimension (`Dim_Customers`)
 | Before Cleaning | After Cleaning |
 | :---: | :---: |
-| ![Customers Before](customers-before.png) | ![Customers After](customers-after.png) |
+| ![Customers Before](Data%20Cleaning/customers-before.png) | ![Customers After](Data%20Cleaning/customers-after.png) |
 
 ---
 
 ## ⭐ Phase 2: Star Schema Data Modeling
 Designed a clean **Star Schema** with one-to-many (`1:*`) single-direction relationships flowing from dimension tables (`Dim_Products`, `Dim_Customers`, `Dim_Date`) into the central `Fact_Sales` table, ensuring fast DAX query execution and unambiguous filter propagation.
 
-![Star Schema Data Model](star-schema.png)
+![Star Schema Data Model](Documentation/star-schema.png)
 
 ---
 
